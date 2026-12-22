@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>Macro Dashboard</title>
+<meta name="description" content="한국 증시 자금, 수출·반도체, 미국 전력 수요 공공 통계">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="uPlot.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar" id="top"><div class="topbar-row">
+  <a class="brand" href="#top"><span aria-hidden="true">🌐</span><b>Macro Dashboard</b></a>
+  <span class="muted">2026-12-22 17:10 기준 사본</span>
+</div></header>
+<main class="public-main">
+  <section id="macro-detail" class="panel-group">
+    <div class="section-head"><h2>한국 자금·수출과 AI 전력</h2><span>공공 통계로 만든 읽기 전용 화면</span></div>
+    <nav id="macroTabs" class="macro-tabs" aria-label="분류"></nav>
+    <div class="macro-bar"><nav id="macroRange" class="macro-range" aria-label="차트 기간"></nav><span id="macroNote" class="muted">불러오는 중…</span></div>
+    <div id="macroDigest" class="macro-digest"></div>
+    <div id="macroCards" class="macro-cards"></div>
+  </section>
+  <footer class="card-meta public-foot">
+    <p>출처: 한국은행 경제통계시스템(ECOS), 관세청 품목별 국가별 수출입실적·금융위원회 금융투자협회종합통계정보(공공데이터포털), U.S. Energy Information Administration. 한국 수출입 총액은 관세청이 작성하고 한국은행 ECOS에 실린 통계입니다.</p>
+    <p>증가율, 비중, 단가, 단계는 원자료를 가공한 값이며 각 기관의 공식 발표가 아닙니다. 값은 2026-12-22 17:10에 만든 사본이라 자동으로 바뀌지 않습니다. 투자 권유가 아닙니다.</p>
+  </footer>
+</main>
+<script src="uPlot.iife.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
