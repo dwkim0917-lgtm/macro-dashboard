@@ -529,5 +529,14 @@ span.lv.lv-alert { background: var(--err-bg); color: var(--err); }
 .sm-median td { font-weight: 600; border-top: 1px solid var(--line); }
 .sm-groups { flex-wrap: wrap; margin: 8px 0; }
 
+/* login page and logout button (other devices only) */
+.login-box { max-width: 340px; margin: 14vh auto 0; padding: 24px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+.login-box h1 { font-size: 18px; margin: 0 0 16px; }
+.login-box label { display: block; font-size: 12.5px; margin-bottom: 5px; }
+.login-box input { width: 100%; box-sizing: border-box; padding: 9px 10px; font-size: 16px; border: 1px solid var(--line); border-radius: 4px; }
+.login-box button { width: 100%; margin-top: 12px; padding: 9px; }
+.login-error { color: var(--err); font-size: 12.5px; margin: 8px 0 0; }
+.logout-form { margin: 0; }
+
 .public-main { max-width: 1320px; margin: 0 auto; padding: 12px 20px 30px; }
 .public-foot { margin-top: 18px; }

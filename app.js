@@ -149,9 +149,7 @@
     const src = el("p", null, "시리즈: ");
     card.series.forEach((s, i) => {
       if (i) src.appendChild(document.createTextNode(", "));
-      if (card.official && /^[A-Z0-9]+$/.test(s.id)) {
-        const a = el("a", null, s.id); a.href = "https://fred.stlouisfed.org/series/" + s.id; a.target = "_blank"; a.rel = "noopener noreferrer"; src.appendChild(a);
-      } else src.appendChild(document.createTextNode(s.id));
+      src.appendChild(document.createTextNode(s.id));
       src.appendChild(document.createTextNode(" (~" + s.latest + ")"));
     });
     det.appendChild(src);

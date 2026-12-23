@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
 <title>Macro Dashboard</title>
-<meta name="description" content="한국 증시 자금, 수출·반도체, 미국 전력 수요 공공 통계">
+<meta name="description" content="한국 자금·수출, AI 투자, 미국 금리·물가·고용 공공 통계">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="uPlot.min.css">
 <link rel="stylesheet" href="style.css">
@@ -13,19 +13,20 @@
 <body>
 <header class="topbar" id="top"><div class="topbar-row">
   <a class="brand" href="#top"><span aria-hidden="true">🌐</span><b>Macro Dashboard</b></a>
-  <span class="muted">2026-12-23 08:40 기준 사본</span>
+  <span class="muted">2026-12-23 13:51 기준 사본</span>
 </div></header>
 <main class="public-main">
   <section id="macro-detail" class="panel-group">
-    <div class="section-head"><h2>한국 자금·수출과 AI 전력</h2><span>공공 통계로 만든 읽기 전용 화면</span></div>
+    <div class="section-head"><h2>한국·미국 거시 지표</h2><span>공공 통계로 만든 읽기 전용 화면</span></div>
     <nav id="macroTabs" class="macro-tabs" aria-label="분류"></nav>
     <div class="macro-bar"><nav id="macroRange" class="macro-range" aria-label="차트 기간"></nav><span id="macroNote" class="muted">불러오는 중…</span></div>
     <div id="macroDigest" class="macro-digest"></div>
     <div id="macroCards" class="macro-cards"></div>
   </section>
   <footer class="card-meta public-foot">
-    <p>출처: 한국은행 경제통계시스템(ECOS), 관세청 품목별 국가별 수출입실적·금융위원회 금융투자협회종합통계정보(공공데이터포털), U.S. Energy Information Administration. 한국 수출입 총액은 관세청이 작성하고 한국은행 ECOS에 실린 통계입니다.</p>
-    <p>증가율, 비중, 단가, 단계는 원자료를 가공한 값이며 각 기관의 공식 발표가 아닙니다. 값은 2026-12-23 08:40에 만든 사본이며 하루 한 번 갱신됩니다. 투자 권유가 아닙니다.</p>
+    <p>출처: 한국은행 경제통계시스템(ECOS), 관세청 품목별 국가별 수출입실적·금융위원회 금융투자협회종합통계정보(공공데이터포털), U.S. Energy Information Administration, Board of Governors of the Federal Reserve System(H.4.1, H.6, H.10, H.15, Z.1, SLOOS, Kim-Wright 연구진 추정), U.S. Bureau of Economic Analysis, U.S. Bureau of Labor Statistics(2026-12-23 조회), 침체 구간은 NBER. 한국 수출입 총액은 관세청이 작성하고 한국은행 ECOS에 실린 통계입니다.</p>
+    <p>BLS.gov cannot vouch for the data or analyses derived from these data after the data have been retrieved from BLS.gov.</p>
+    <p>증가율, 비중, 단가, 단계는 원자료를 가공한 값이며 각 기관의 공식 발표가 아닙니다. 값은 2026-12-23 13:51에 만든 사본이며 하루 한 번 갱신됩니다. 투자 권유가 아닙니다.</p>
   </footer>
 </main>
 <script src="uPlot.iife.min.js"></script>
