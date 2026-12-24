@@ -218,7 +218,7 @@
   async function load() {
     const seq = ++state.seq;
     try {
-      const data = await getJSON("data/" + encodeURIComponent(state.cat) + ".json?v=202612240840");
+      const data = await getJSON("data/" + encodeURIComponent(state.cat) + ".json?v=202612240941");
       if (seq !== state.seq) return;
       state.data = data; renderTabs(); renderCards();
     } catch (e) {
